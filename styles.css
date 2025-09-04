@@ -1,0 +1,128 @@
+body {
+  font-family: 'Bai Jamjuree', sans-serif;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text-container {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    
+}
+
+.para {
+    margin-top: -10px;
+    color: hsl(201, 11%, 66%);
+}
+
+.text-container2 {
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.btn-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.05);
+
+    
+}
+
+.green {
+    background-color: hsl(171, 66%, 44%);
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    color: white;
+    border: #f2f2f2;
+}
+
+.purple {
+    background-color: hsl(233, 100%, 69%);
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    color: white;
+    border: #f2f2f2;
+}
+
+.image-container {
+    display: flex;
+    gap: 70px;
+    margin-left: 80px;
+}
+
+.computer {
+    height: 390px;
+    width: 500px;
+}
+
+.devices {
+    height: 300px;
+    width: 500px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;       /* allows wrapping on smaller screens */
+    justify-content: center;
+    gap: 6rem;           /* spacing between items */
+  }
+
+  .gallery-item {
+    display: flex;
+    flex-direction: column; /* stack image and text vertically */
+    align-items: center;    /* center text under image */
+    width: 150px;           /* optional fixed width */
+  }
+
+  .gallery-item img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+
+  .caption {
+    margin-top: 0.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #333;
+  }
+
+  .comp-companies {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 50px;
+  }
+
+  footer {
+    background-color: #f2f2f2;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .grid-footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+  }
+
+  h3, h4, h5 {
+    color: hsl(210, 10%, 33%);
+  }
+  
+
